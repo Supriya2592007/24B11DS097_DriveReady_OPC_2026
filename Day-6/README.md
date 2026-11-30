@@ -1,4 +1,6 @@
 # &#x20;Campus Buddy: AI-Powered College Helpdesk
+## Google Colab Notebook
+-https://colab.research.google.com/drive/1odRrRaDqvQp1BqTwYdFz6wCIXWdhg_zy?usp=sharing
 
 ## &#x20;Project Overview
 
