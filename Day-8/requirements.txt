@@ -1,0 +1,6 @@
+langchain
+langchain-groq
+groq
+langgraph>=1.2,<2
+python-dotenv
+pydantic

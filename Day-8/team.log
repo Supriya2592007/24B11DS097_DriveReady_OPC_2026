@@ -1,0 +1,202 @@
+2026-12-03 01:07:37 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:07:37 INFO Agent executed: student_support
+2026-12-03 01:07:38 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:07:38 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:07:38 INFO Agent executed: student_support
+2026-12-03 01:07:39 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:07:39 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:07:39 INFO Agent executed: student_support
+2026-12-03 01:07:40 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:07:40 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:07:40 INFO Agent executed: student_support
+2026-12-03 01:07:40 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 ERROR Graph stopped at its configured recursion limit
+2026-12-03 01:08:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Admin approved a student service request
+2026-12-03 01:08:36 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:08:36 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Admin approved a student service request
+2026-12-03 01:08:36 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:08:36 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Admin rejected a student service request
+2026-12-03 01:08:36 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:08:36 INFO Agent executed: decline
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Admin rejected a student service request
+2026-12-03 01:08:36 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:08:36 INFO Agent executed: decline
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Admin rejected a student service request
+2026-12-03 01:08:36 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:08:36 INFO Agent executed: decline
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_communication: student communication draft requested
+2026-12-03 01:08:36 INFO Agent executed: student_communication
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Admin approved a student service request
+2026-12-03 01:08:36 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:08:36 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Admin rejected a student service request
+2026-12-03 01:08:36 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:08:36 INFO Agent executed: decline
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Admin approved a student service request
+2026-12-03 01:08:36 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:08:36 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 ERROR Campus Buddy could not reach the Groq service
+2026-12-03 01:09:26 ERROR Graph stopped at its configured recursion limit
+2026-12-03 01:09:26 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:09:26 INFO Agent executed: student_support
+2026-12-03 01:09:26 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:09:26 INFO Agent executed: admin_approval
+2026-12-03 01:09:26 INFO Agent executed: admin_approval
+2026-12-03 01:09:26 INFO Admin approved a student service request
+2026-12-03 01:09:26 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:09:26 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:09:26 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Admin approved a student service request
+2026-12-03 01:09:27 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:09:27 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Admin rejected a student service request
+2026-12-03 01:09:27 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:09:27 INFO Agent executed: decline
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Admin rejected a student service request
+2026-12-03 01:09:27 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:09:27 INFO Agent executed: decline
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Admin rejected a student service request
+2026-12-03 01:09:27 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:09:27 INFO Agent executed: decline
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_communication: student communication draft requested
+2026-12-03 01:09:27 INFO Agent executed: student_communication
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Admin approved a student service request
+2026-12-03 01:09:27 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:09:27 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Admin rejected a student service request
+2026-12-03 01:09:27 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:09:27 INFO Agent executed: decline
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Admin approved a student service request
+2026-12-03 01:09:27 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:09:27 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 ERROR Campus Buddy could not reach the Groq service
