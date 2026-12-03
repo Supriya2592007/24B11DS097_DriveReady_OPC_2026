@@ -1,0 +1,9 @@
+langchain
+langchain-groq
+groq
+langgraph>=1.2,<2
+python-dotenv
+pydantic
+python-telegram-bot>=22,<23
+gspread>=6,<7
+google-auth>=2,<3

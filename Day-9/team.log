@@ -1,0 +1,1206 @@
+2026-12-03 01:07:37 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:07:37 INFO Agent executed: student_support
+2026-12-03 01:07:38 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:07:38 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:07:38 INFO Agent executed: student_support
+2026-12-03 01:07:39 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:07:39 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:07:39 INFO Agent executed: student_support
+2026-12-03 01:07:40 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:07:40 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:07:40 INFO Agent executed: student_support
+2026-12-03 01:07:40 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 ERROR Graph stopped at its configured recursion limit
+2026-12-03 01:08:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Admin approved a student service request
+2026-12-03 01:08:36 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:08:36 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Admin approved a student service request
+2026-12-03 01:08:36 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:08:36 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Admin rejected a student service request
+2026-12-03 01:08:36 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:08:36 INFO Agent executed: decline
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Admin rejected a student service request
+2026-12-03 01:08:36 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:08:36 INFO Agent executed: decline
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Admin rejected a student service request
+2026-12-03 01:08:36 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:08:36 INFO Agent executed: decline
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_communication: student communication draft requested
+2026-12-03 01:08:36 INFO Agent executed: student_communication
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Admin approved a student service request
+2026-12-03 01:08:36 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:08:36 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Admin rejected a student service request
+2026-12-03 01:08:36 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:08:36 INFO Agent executed: decline
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Agent executed: admin_approval
+2026-12-03 01:08:36 INFO Admin approved a student service request
+2026-12-03 01:08:36 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:08:36 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:08:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:08:36 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:08:36 INFO Agent executed: student_support
+2026-12-03 01:08:36 ERROR Campus Buddy could not reach the Groq service
+2026-12-03 01:09:26 ERROR Graph stopped at its configured recursion limit
+2026-12-03 01:09:26 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:09:26 INFO Agent executed: student_support
+2026-12-03 01:09:26 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:09:26 INFO Agent executed: admin_approval
+2026-12-03 01:09:26 INFO Agent executed: admin_approval
+2026-12-03 01:09:26 INFO Admin approved a student service request
+2026-12-03 01:09:26 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:09:26 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:09:26 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Admin approved a student service request
+2026-12-03 01:09:27 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:09:27 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Admin rejected a student service request
+2026-12-03 01:09:27 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:09:27 INFO Agent executed: decline
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Admin rejected a student service request
+2026-12-03 01:09:27 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:09:27 INFO Agent executed: decline
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Admin rejected a student service request
+2026-12-03 01:09:27 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:09:27 INFO Agent executed: decline
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_communication: student communication draft requested
+2026-12-03 01:09:27 INFO Agent executed: student_communication
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Admin approved a student service request
+2026-12-03 01:09:27 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:09:27 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Admin rejected a student service request
+2026-12-03 01:09:27 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:09:27 INFO Agent executed: decline
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Agent executed: admin_approval
+2026-12-03 01:09:27 INFO Admin approved a student service request
+2026-12-03 01:09:27 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:09:27 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:09:27 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:09:27 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:09:27 INFO Agent executed: student_support
+2026-12-03 01:09:27 ERROR Campus Buddy could not reach the Groq service
+2026-12-03 01:35:08 ERROR Graph stopped at its configured recursion limit
+2026-12-03 01:35:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:35:08 INFO Agent executed: student_support
+2026-12-03 01:35:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:35:08 INFO Agent executed: admin_approval
+2026-12-03 01:35:08 INFO Agent executed: admin_approval
+2026-12-03 01:35:08 INFO Admin approved a student service request
+2026-12-03 01:35:08 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:35:08 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:35:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:35:08 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:35:08 INFO Agent executed: student_support
+2026-12-03 01:35:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:35:08 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:35:08 INFO Agent executed: student_support
+2026-12-03 01:35:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:35:08 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:35:08 INFO Agent executed: student_support
+2026-12-03 01:35:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:35:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:35:08 INFO Agent executed: student_support
+2026-12-03 01:35:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:35:08 INFO Agent executed: admin_approval
+2026-12-03 01:35:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:35:08 INFO Agent executed: student_support
+2026-12-03 01:35:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:35:08 INFO Agent executed: admin_approval
+2026-12-03 01:35:08 INFO Agent executed: admin_approval
+2026-12-03 01:35:08 INFO Admin approved a student service request
+2026-12-03 01:35:08 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:35:08 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:35:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:35:08 INFO Agent executed: admin_approval
+2026-12-03 01:35:08 INFO Admin rejected a student service request
+2026-12-03 01:35:08 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:35:08 INFO Agent executed: decline
+2026-12-03 01:35:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:35:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:35:08 INFO Agent executed: student_support
+2026-12-03 01:35:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:35:08 INFO Agent executed: admin_approval
+2026-12-03 01:35:08 INFO Agent executed: admin_approval
+2026-12-03 01:35:08 INFO Agent executed: admin_approval
+2026-12-03 01:35:08 INFO Admin rejected a student service request
+2026-12-03 01:35:08 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:35:08 INFO Agent executed: decline
+2026-12-03 01:35:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:35:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:35:08 INFO Agent executed: student_support
+2026-12-03 01:35:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:35:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:35:08 INFO Agent executed: student_support
+2026-12-03 01:35:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:35:08 INFO Agent executed: admin_approval
+2026-12-03 01:35:08 INFO Agent executed: admin_approval
+2026-12-03 01:35:08 INFO Admin rejected a student service request
+2026-12-03 01:35:08 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:35:08 INFO Agent executed: decline
+2026-12-03 01:35:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:35:08 INFO Supervisor selected student_communication: student communication draft requested
+2026-12-03 01:35:08 INFO Agent executed: student_communication
+2026-12-03 01:35:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:35:08 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:35:08 INFO Agent executed: student_support
+2026-12-03 01:35:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:35:08 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:35:08 INFO Agent executed: student_support
+2026-12-03 01:35:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:35:08 INFO Agent executed: admin_approval
+2026-12-03 01:35:08 INFO Agent executed: admin_approval
+2026-12-03 01:35:08 INFO Admin approved a student service request
+2026-12-03 01:35:08 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:35:08 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:35:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:35:08 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:35:08 INFO Agent executed: student_support
+2026-12-03 01:35:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:35:08 INFO Agent executed: admin_approval
+2026-12-03 01:35:08 INFO Agent executed: admin_approval
+2026-12-03 01:35:08 INFO Admin rejected a student service request
+2026-12-03 01:35:08 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:35:08 INFO Agent executed: decline
+2026-12-03 01:35:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:35:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:35:08 INFO Agent executed: student_support
+2026-12-03 01:35:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:35:08 INFO Agent executed: admin_approval
+2026-12-03 01:35:08 INFO Agent executed: admin_approval
+2026-12-03 01:35:08 INFO Admin approved a student service request
+2026-12-03 01:35:08 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:35:08 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:35:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:35:08 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:35:08 INFO Agent executed: student_support
+2026-12-03 01:35:08 ERROR Campus Buddy could not reach the Groq service
+2026-12-03 01:40:00 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:40:00 INFO Agent executed: student_support
+2026-12-03 01:40:00 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:40:00 INFO Agent executed: admin_approval
+2026-12-03 01:40:00 INFO Telegram submitted a request for admin approval
+2026-12-03 01:40:00 INFO Agent executed: admin_approval
+2026-12-03 01:40:00 INFO Admin approved a student service request
+2026-12-03 01:40:00 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:40:00 WARNING Google Sheets unavailable; using CSV fallback (GoogleSheetsIntegrationError)
+2026-12-03 01:40:00 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:40:00 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:40:00 INFO Telegram admin decision completed
+2026-12-03 01:40:00 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:40:00 INFO Agent executed: student_support
+2026-12-03 01:40:00 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:40:00 INFO Agent executed: admin_approval
+2026-12-03 01:40:00 INFO Telegram submitted a request for admin approval
+2026-12-03 01:40:00 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:40:00 INFO Agent executed: student_support
+2026-12-03 01:40:00 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:40:00 INFO Agent executed: admin_approval
+2026-12-03 01:40:00 INFO Telegram submitted a request for admin approval
+2026-12-03 01:40:00 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:40:00 INFO Agent executed: student_support
+2026-12-03 01:40:00 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:40:00 INFO Agent executed: admin_approval
+2026-12-03 01:40:00 INFO Telegram submitted a request for admin approval
+2026-12-03 01:40:00 INFO Agent executed: admin_approval
+2026-12-03 01:40:00 INFO Admin rejected a student service request
+2026-12-03 01:40:00 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:40:00 INFO Agent executed: decline
+2026-12-03 01:40:00 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:40:00 INFO Telegram admin decision completed
+2026-12-03 01:40:00 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:40:00 INFO Agent executed: student_support
+2026-12-03 01:40:00 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:40:00 INFO Agent executed: admin_approval
+2026-12-03 01:40:00 INFO Telegram submitted a request for admin approval
+2026-12-03 01:40:00 INFO Agent executed: admin_approval
+2026-12-03 01:40:00 INFO Admin approved a student service request
+2026-12-03 01:40:00 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:40:00 WARNING Google Sheets unavailable; using CSV fallback (GoogleSheetsIntegrationError)
+2026-12-03 01:40:00 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:40:00 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:40:00 INFO Telegram admin decision completed
+2026-12-03 01:40:00 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:40:00 INFO Agent executed: student_support
+2026-12-03 01:40:00 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:40:00 INFO Agent executed: admin_approval
+2026-12-03 01:40:00 INFO Telegram submitted a request for admin approval
+2026-12-03 01:40:00 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:40:00 INFO Agent executed: student_support
+2026-12-03 01:40:00 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:40:00 INFO Agent executed: admin_approval
+2026-12-03 01:40:00 INFO Telegram submitted a request for admin approval
+2026-12-03 01:40:00 WARNING Rejected an unauthorized Telegram approval action
+2026-12-03 01:40:01 WARNING Email notification skipped; GMAIL_ADDRESS or GMAIL_APP_PASSWORD is missing
+2026-12-03 01:40:01 WARNING Google Sheets unavailable; using CSV fallback (GoogleSheetsIntegrationError)
+2026-12-03 01:40:01 ERROR Graph stopped at its configured recursion limit
+2026-12-03 01:40:01 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:40:01 INFO Agent executed: student_support
+2026-12-03 01:40:01 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:40:01 INFO Agent executed: admin_approval
+2026-12-03 01:40:01 INFO Agent executed: admin_approval
+2026-12-03 01:40:01 INFO Admin approved a student service request
+2026-12-03 01:40:01 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:40:01 WARNING Google Sheets unavailable; using CSV fallback (GoogleSheetsIntegrationError)
+2026-12-03 01:40:01 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:40:01 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:40:01 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:40:01 INFO Agent executed: student_support
+2026-12-03 01:40:01 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:40:01 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:40:01 INFO Agent executed: student_support
+2026-12-03 01:40:01 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:40:01 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:40:01 INFO Agent executed: student_support
+2026-12-03 01:40:01 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:40:01 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:40:01 INFO Agent executed: student_support
+2026-12-03 01:40:01 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:40:01 INFO Agent executed: admin_approval
+2026-12-03 01:40:01 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:40:01 INFO Agent executed: student_support
+2026-12-03 01:40:01 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:40:01 INFO Agent executed: admin_approval
+2026-12-03 01:40:01 INFO Agent executed: admin_approval
+2026-12-03 01:40:01 INFO Admin approved a student service request
+2026-12-03 01:40:01 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:40:01 WARNING Google Sheets unavailable; using CSV fallback (GoogleSheetsIntegrationError)
+2026-12-03 01:40:02 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:40:02 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:40:02 INFO Agent executed: admin_approval
+2026-12-03 01:40:02 INFO Admin rejected a student service request
+2026-12-03 01:40:02 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:40:02 INFO Agent executed: decline
+2026-12-03 01:40:02 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:40:02 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:40:02 INFO Agent executed: student_support
+2026-12-03 01:40:02 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:40:02 INFO Agent executed: admin_approval
+2026-12-03 01:40:02 INFO Agent executed: admin_approval
+2026-12-03 01:40:02 INFO Agent executed: admin_approval
+2026-12-03 01:40:02 INFO Admin rejected a student service request
+2026-12-03 01:40:02 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:40:02 INFO Agent executed: decline
+2026-12-03 01:40:02 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:40:02 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:40:02 INFO Agent executed: student_support
+2026-12-03 01:40:02 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:40:02 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:40:02 INFO Agent executed: student_support
+2026-12-03 01:40:02 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:40:02 INFO Agent executed: admin_approval
+2026-12-03 01:40:02 INFO Agent executed: admin_approval
+2026-12-03 01:40:02 INFO Admin rejected a student service request
+2026-12-03 01:40:02 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:40:02 INFO Agent executed: decline
+2026-12-03 01:40:02 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:40:02 INFO Supervisor selected student_communication: student communication draft requested
+2026-12-03 01:40:02 INFO Agent executed: student_communication
+2026-12-03 01:40:02 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:40:02 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:40:02 INFO Agent executed: student_support
+2026-12-03 01:40:02 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:40:02 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:40:02 INFO Agent executed: student_support
+2026-12-03 01:40:02 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:40:02 INFO Agent executed: admin_approval
+2026-12-03 01:40:02 INFO Agent executed: admin_approval
+2026-12-03 01:40:02 INFO Admin approved a student service request
+2026-12-03 01:40:02 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:40:02 WARNING Google Sheets unavailable; using CSV fallback (GoogleSheetsIntegrationError)
+2026-12-03 01:40:02 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:40:02 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:40:02 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:40:02 INFO Agent executed: student_support
+2026-12-03 01:40:02 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:40:02 INFO Agent executed: admin_approval
+2026-12-03 01:40:02 INFO Agent executed: admin_approval
+2026-12-03 01:40:02 INFO Admin rejected a student service request
+2026-12-03 01:40:02 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:40:02 INFO Agent executed: decline
+2026-12-03 01:40:02 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:40:02 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:40:02 INFO Agent executed: student_support
+2026-12-03 01:40:02 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:40:02 INFO Agent executed: admin_approval
+2026-12-03 01:40:02 INFO Agent executed: admin_approval
+2026-12-03 01:40:02 INFO Admin approved a student service request
+2026-12-03 01:40:02 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:40:02 WARNING Google Sheets unavailable; using CSV fallback (GoogleSheetsIntegrationError)
+2026-12-03 01:40:02 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:40:02 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:40:02 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:40:02 INFO Agent executed: student_support
+2026-12-03 01:40:02 ERROR Campus Buddy could not reach the Groq service
+2026-12-03 01:41:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:08 INFO Agent executed: student_support
+2026-12-03 01:41:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:41:08 INFO Agent executed: admin_approval
+2026-12-03 01:41:08 INFO Telegram submitted a request for admin approval
+2026-12-03 01:41:08 INFO Agent executed: admin_approval
+2026-12-03 01:41:08 INFO Admin approved a student service request
+2026-12-03 01:41:08 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:41:08 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:41:08 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:41:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:41:08 INFO Telegram admin decision completed
+2026-12-03 01:41:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:08 INFO Agent executed: student_support
+2026-12-03 01:41:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:41:08 INFO Agent executed: admin_approval
+2026-12-03 01:41:08 INFO Telegram submitted a request for admin approval
+2026-12-03 01:41:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:08 INFO Agent executed: student_support
+2026-12-03 01:41:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:41:08 INFO Agent executed: admin_approval
+2026-12-03 01:41:08 INFO Telegram submitted a request for admin approval
+2026-12-03 01:41:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:08 INFO Agent executed: student_support
+2026-12-03 01:41:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:41:08 INFO Agent executed: admin_approval
+2026-12-03 01:41:08 INFO Telegram submitted a request for admin approval
+2026-12-03 01:41:08 INFO Agent executed: admin_approval
+2026-12-03 01:41:08 INFO Admin rejected a student service request
+2026-12-03 01:41:08 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:41:08 INFO Agent executed: decline
+2026-12-03 01:41:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:41:08 INFO Telegram admin decision completed
+2026-12-03 01:41:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:08 INFO Agent executed: student_support
+2026-12-03 01:41:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:41:08 INFO Agent executed: admin_approval
+2026-12-03 01:41:08 INFO Telegram submitted a request for admin approval
+2026-12-03 01:41:08 INFO Agent executed: admin_approval
+2026-12-03 01:41:08 INFO Admin approved a student service request
+2026-12-03 01:41:08 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:41:08 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:41:08 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:41:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:41:08 INFO Telegram admin decision completed
+2026-12-03 01:41:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:08 INFO Agent executed: student_support
+2026-12-03 01:41:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:41:08 INFO Agent executed: admin_approval
+2026-12-03 01:41:08 INFO Telegram submitted a request for admin approval
+2026-12-03 01:41:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:08 INFO Agent executed: student_support
+2026-12-03 01:41:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:41:08 INFO Agent executed: admin_approval
+2026-12-03 01:41:08 ERROR Telegram could not deliver an approval notification
+2026-12-03 01:41:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:08 INFO Agent executed: student_support
+2026-12-03 01:41:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:41:08 INFO Agent executed: admin_approval
+2026-12-03 01:41:08 INFO Telegram submitted a request for admin approval
+2026-12-03 01:41:08 WARNING Rejected an unauthorized Telegram approval action
+2026-12-03 01:41:09 WARNING Email notification skipped; GMAIL_ADDRESS or GMAIL_APP_PASSWORD is missing
+2026-12-03 01:41:09 WARNING Google Sheets unavailable (SHEET_ID is not configured.); using CSV fallback
+2026-12-03 01:41:09 ERROR Graph stopped at its configured recursion limit
+2026-12-03 01:41:09 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:09 INFO Agent executed: student_support
+2026-12-03 01:41:09 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:41:09 INFO Agent executed: admin_approval
+2026-12-03 01:41:09 INFO Agent executed: admin_approval
+2026-12-03 01:41:09 INFO Admin approved a student service request
+2026-12-03 01:41:09 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:41:09 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:41:09 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:41:09 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:41:09 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:41:09 INFO Agent executed: student_support
+2026-12-03 01:41:09 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:41:09 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:41:09 INFO Agent executed: student_support
+2026-12-03 01:41:09 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:41:09 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:41:09 INFO Agent executed: student_support
+2026-12-03 01:41:09 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:41:09 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:09 INFO Agent executed: student_support
+2026-12-03 01:41:09 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:41:09 INFO Agent executed: admin_approval
+2026-12-03 01:41:09 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:09 INFO Agent executed: student_support
+2026-12-03 01:41:09 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:41:09 INFO Agent executed: admin_approval
+2026-12-03 01:41:09 INFO Agent executed: admin_approval
+2026-12-03 01:41:09 INFO Admin approved a student service request
+2026-12-03 01:41:09 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:41:09 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:41:09 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:41:09 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:41:09 INFO Agent executed: admin_approval
+2026-12-03 01:41:09 INFO Admin rejected a student service request
+2026-12-03 01:41:09 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:41:09 INFO Agent executed: decline
+2026-12-03 01:41:09 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:41:09 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:09 INFO Agent executed: student_support
+2026-12-03 01:41:09 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:41:09 INFO Agent executed: admin_approval
+2026-12-03 01:41:09 INFO Agent executed: admin_approval
+2026-12-03 01:41:09 INFO Agent executed: admin_approval
+2026-12-03 01:41:09 INFO Admin rejected a student service request
+2026-12-03 01:41:09 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:41:09 INFO Agent executed: decline
+2026-12-03 01:41:09 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:41:09 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:09 INFO Agent executed: student_support
+2026-12-03 01:41:09 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:41:09 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:09 INFO Agent executed: student_support
+2026-12-03 01:41:09 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:41:09 INFO Agent executed: admin_approval
+2026-12-03 01:41:09 INFO Agent executed: admin_approval
+2026-12-03 01:41:09 INFO Admin rejected a student service request
+2026-12-03 01:41:09 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:41:09 INFO Agent executed: decline
+2026-12-03 01:41:09 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:41:09 INFO Supervisor selected student_communication: student communication draft requested
+2026-12-03 01:41:09 INFO Agent executed: student_communication
+2026-12-03 01:41:09 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:41:09 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:41:09 INFO Agent executed: student_support
+2026-12-03 01:41:09 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:41:09 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:41:09 INFO Agent executed: student_support
+2026-12-03 01:41:09 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:41:09 INFO Agent executed: admin_approval
+2026-12-03 01:41:09 INFO Agent executed: admin_approval
+2026-12-03 01:41:09 INFO Admin approved a student service request
+2026-12-03 01:41:09 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:41:09 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:41:09 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:41:09 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:41:09 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:41:09 INFO Agent executed: student_support
+2026-12-03 01:41:09 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:41:09 INFO Agent executed: admin_approval
+2026-12-03 01:41:09 INFO Agent executed: admin_approval
+2026-12-03 01:41:09 INFO Admin rejected a student service request
+2026-12-03 01:41:09 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:41:09 INFO Agent executed: decline
+2026-12-03 01:41:09 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:41:09 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:09 INFO Agent executed: student_support
+2026-12-03 01:41:09 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:41:09 INFO Agent executed: admin_approval
+2026-12-03 01:41:09 INFO Agent executed: admin_approval
+2026-12-03 01:41:09 INFO Admin approved a student service request
+2026-12-03 01:41:09 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:41:09 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:41:09 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:41:09 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:41:09 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:41:09 INFO Agent executed: student_support
+2026-12-03 01:41:09 ERROR Campus Buddy could not reach the Groq service
+2026-12-03 01:41:46 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:46 INFO Agent executed: student_support
+2026-12-03 01:41:47 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:47 INFO Agent executed: student_support
+2026-12-03 01:41:47 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:47 INFO Agent executed: student_support
+2026-12-03 01:41:47 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:47 INFO Agent executed: student_support
+2026-12-03 01:41:47 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:47 INFO Agent executed: student_support
+2026-12-03 01:41:47 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:47 INFO Agent executed: student_support
+2026-12-03 01:41:47 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:41:47 INFO Agent executed: student_support
+2026-12-03 01:41:47 WARNING Email notification skipped; GMAIL_ADDRESS or GMAIL_APP_PASSWORD is missing
+2026-12-03 01:41:47 WARNING Google Sheets unavailable (SHEET_ID is not configured.); using CSV fallback
+2026-12-03 01:42:23 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:42:23 INFO Agent executed: student_support
+2026-12-03 01:42:23 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:42:23 INFO Agent executed: admin_approval
+2026-12-03 01:42:23 INFO Telegram submitted a request for admin approval
+2026-12-03 01:42:23 INFO Agent executed: admin_approval
+2026-12-03 01:42:23 INFO Admin approved a student service request
+2026-12-03 01:42:23 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:42:23 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:42:23 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:42:23 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:42:23 INFO Telegram admin decision completed
+2026-12-03 01:42:23 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:42:23 INFO Agent executed: student_support
+2026-12-03 01:42:23 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:42:23 INFO Agent executed: admin_approval
+2026-12-03 01:42:23 INFO Telegram submitted a request for admin approval
+2026-12-03 01:42:23 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:42:23 INFO Agent executed: student_support
+2026-12-03 01:42:23 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:42:23 INFO Agent executed: admin_approval
+2026-12-03 01:42:23 INFO Telegram submitted a request for admin approval
+2026-12-03 01:42:23 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:42:23 INFO Agent executed: student_support
+2026-12-03 01:42:23 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:42:23 INFO Agent executed: admin_approval
+2026-12-03 01:42:23 INFO Telegram submitted a request for admin approval
+2026-12-03 01:42:23 INFO Agent executed: admin_approval
+2026-12-03 01:42:23 INFO Admin rejected a student service request
+2026-12-03 01:42:23 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:42:23 INFO Agent executed: decline
+2026-12-03 01:42:23 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:42:23 INFO Telegram admin decision completed
+2026-12-03 01:42:23 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:42:23 INFO Agent executed: student_support
+2026-12-03 01:42:23 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:42:23 INFO Agent executed: admin_approval
+2026-12-03 01:42:23 INFO Telegram submitted a request for admin approval
+2026-12-03 01:42:23 INFO Agent executed: admin_approval
+2026-12-03 01:42:23 INFO Admin approved a student service request
+2026-12-03 01:42:23 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:42:23 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:42:24 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:42:24 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:42:24 INFO Telegram admin decision completed
+2026-12-03 01:42:24 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:42:24 INFO Agent executed: student_support
+2026-12-03 01:42:24 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:42:24 INFO Agent executed: admin_approval
+2026-12-03 01:42:24 INFO Telegram submitted a request for admin approval
+2026-12-03 01:42:24 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:42:24 INFO Agent executed: student_support
+2026-12-03 01:42:24 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:42:24 INFO Agent executed: admin_approval
+2026-12-03 01:42:24 ERROR Telegram could not deliver an approval notification
+2026-12-03 01:42:24 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:42:24 INFO Agent executed: student_support
+2026-12-03 01:42:24 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:42:24 INFO Agent executed: admin_approval
+2026-12-03 01:42:24 INFO Telegram submitted a request for admin approval
+2026-12-03 01:42:24 WARNING Rejected an unauthorized Telegram approval action
+2026-12-03 01:42:25 WARNING Email notification skipped; GMAIL_ADDRESS or GMAIL_APP_PASSWORD is missing
+2026-12-03 01:42:25 WARNING Google Sheets unavailable (SHEET_ID is not configured.); using CSV fallback
+2026-12-03 01:44:07 ERROR Graph stopped at its configured recursion limit
+2026-12-03 01:44:07 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:07 INFO Agent executed: student_support
+2026-12-03 01:44:07 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:07 INFO Agent executed: admin_approval
+2026-12-03 01:44:07 INFO Agent executed: admin_approval
+2026-12-03 01:44:07 INFO Admin approved a student service request
+2026-12-03 01:44:07 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:44:07 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:44:07 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:44:07 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:07 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:44:07 INFO Agent executed: student_support
+2026-12-03 01:44:07 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:07 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:44:07 INFO Agent executed: student_support
+2026-12-03 01:44:07 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:07 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:44:07 INFO Agent executed: student_support
+2026-12-03 01:44:07 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:07 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:07 INFO Agent executed: student_support
+2026-12-03 01:44:07 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:07 INFO Agent executed: admin_approval
+2026-12-03 01:44:07 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:07 INFO Agent executed: student_support
+2026-12-03 01:44:07 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:08 INFO Agent executed: admin_approval
+2026-12-03 01:44:08 INFO Agent executed: admin_approval
+2026-12-03 01:44:08 INFO Admin approved a student service request
+2026-12-03 01:44:08 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:44:08 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:44:08 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:44:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:08 INFO Agent executed: admin_approval
+2026-12-03 01:44:08 INFO Admin rejected a student service request
+2026-12-03 01:44:08 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:44:08 INFO Agent executed: decline
+2026-12-03 01:44:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:08 INFO Agent executed: student_support
+2026-12-03 01:44:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:08 INFO Agent executed: admin_approval
+2026-12-03 01:44:08 INFO Agent executed: admin_approval
+2026-12-03 01:44:08 INFO Agent executed: admin_approval
+2026-12-03 01:44:08 INFO Admin rejected a student service request
+2026-12-03 01:44:08 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:44:08 INFO Agent executed: decline
+2026-12-03 01:44:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:08 INFO Agent executed: student_support
+2026-12-03 01:44:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:08 INFO Agent executed: student_support
+2026-12-03 01:44:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:08 INFO Agent executed: admin_approval
+2026-12-03 01:44:08 INFO Agent executed: admin_approval
+2026-12-03 01:44:08 INFO Admin rejected a student service request
+2026-12-03 01:44:08 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:44:08 INFO Agent executed: decline
+2026-12-03 01:44:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:08 INFO Supervisor selected student_communication: student communication draft requested
+2026-12-03 01:44:08 INFO Agent executed: student_communication
+2026-12-03 01:44:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:08 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:44:08 INFO Agent executed: student_support
+2026-12-03 01:44:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:08 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:44:08 INFO Agent executed: student_support
+2026-12-03 01:44:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:08 INFO Agent executed: admin_approval
+2026-12-03 01:44:08 INFO Agent executed: admin_approval
+2026-12-03 01:44:08 INFO Admin approved a student service request
+2026-12-03 01:44:08 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:44:08 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:44:08 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:44:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:08 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:44:08 INFO Agent executed: student_support
+2026-12-03 01:44:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:08 INFO Agent executed: admin_approval
+2026-12-03 01:44:08 INFO Agent executed: admin_approval
+2026-12-03 01:44:08 INFO Admin rejected a student service request
+2026-12-03 01:44:08 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:44:08 INFO Agent executed: decline
+2026-12-03 01:44:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:08 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:08 INFO Agent executed: student_support
+2026-12-03 01:44:08 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:08 INFO Agent executed: admin_approval
+2026-12-03 01:44:08 INFO Agent executed: admin_approval
+2026-12-03 01:44:08 INFO Admin approved a student service request
+2026-12-03 01:44:08 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:44:08 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:44:08 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:44:08 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:08 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:44:08 INFO Agent executed: student_support
+2026-12-03 01:44:08 ERROR Campus Buddy could not reach the Groq service
+2026-12-03 01:44:35 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:35 INFO Agent executed: student_support
+2026-12-03 01:44:35 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:35 INFO Agent executed: admin_approval
+2026-12-03 01:44:35 INFO Telegram submitted a request for admin approval
+2026-12-03 01:44:35 INFO Agent executed: admin_approval
+2026-12-03 01:44:35 INFO Admin approved a student service request
+2026-12-03 01:44:35 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:44:35 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:44:35 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:44:35 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:35 INFO Telegram admin decision completed
+2026-12-03 01:44:35 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:35 INFO Agent executed: student_support
+2026-12-03 01:44:35 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:35 INFO Agent executed: admin_approval
+2026-12-03 01:44:35 INFO Telegram submitted a request for admin approval
+2026-12-03 01:44:35 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:35 INFO Agent executed: student_support
+2026-12-03 01:44:35 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:35 INFO Agent executed: admin_approval
+2026-12-03 01:44:35 INFO Telegram submitted a request for admin approval
+2026-12-03 01:44:35 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:35 INFO Agent executed: student_support
+2026-12-03 01:44:35 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:35 INFO Agent executed: admin_approval
+2026-12-03 01:44:35 INFO Telegram submitted a request for admin approval
+2026-12-03 01:44:35 INFO Agent executed: admin_approval
+2026-12-03 01:44:35 INFO Admin rejected a student service request
+2026-12-03 01:44:35 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:44:35 INFO Agent executed: decline
+2026-12-03 01:44:35 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:35 INFO Telegram admin decision completed
+2026-12-03 01:44:35 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:35 INFO Agent executed: student_support
+2026-12-03 01:44:35 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:35 INFO Agent executed: admin_approval
+2026-12-03 01:44:35 INFO Telegram submitted a request for admin approval
+2026-12-03 01:44:35 INFO Agent executed: admin_approval
+2026-12-03 01:44:35 INFO Admin approved a student service request
+2026-12-03 01:44:35 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:44:35 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:44:35 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:44:35 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:35 INFO Telegram admin decision completed
+2026-12-03 01:44:35 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:35 INFO Agent executed: student_support
+2026-12-03 01:44:35 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:35 INFO Agent executed: admin_approval
+2026-12-03 01:44:35 INFO Telegram submitted a request for admin approval
+2026-12-03 01:44:35 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:35 INFO Agent executed: student_support
+2026-12-03 01:44:35 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:35 INFO Agent executed: admin_approval
+2026-12-03 01:44:35 ERROR Telegram could not deliver an approval notification
+2026-12-03 01:44:35 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:35 INFO Agent executed: student_support
+2026-12-03 01:44:35 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:35 INFO Agent executed: admin_approval
+2026-12-03 01:44:35 INFO Telegram submitted a request for admin approval
+2026-12-03 01:44:35 WARNING Rejected an unauthorized Telegram approval action
+2026-12-03 01:44:36 WARNING Email notification skipped; GMAIL_ADDRESS or GMAIL_APP_PASSWORD is missing
+2026-12-03 01:44:36 WARNING Google Sheets unavailable (mock credentials missing); using CSV fallback
+2026-12-03 01:44:36 WARNING Google Sheets unavailable (SHEET_ID is not configured.); using CSV fallback
+2026-12-03 01:44:36 ERROR Graph stopped at its configured recursion limit
+2026-12-03 01:44:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:36 INFO Agent executed: student_support
+2026-12-03 01:44:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:36 INFO Agent executed: admin_approval
+2026-12-03 01:44:36 INFO Agent executed: admin_approval
+2026-12-03 01:44:36 INFO Admin approved a student service request
+2026-12-03 01:44:36 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:44:36 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:44:36 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:44:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:36 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:44:36 INFO Agent executed: student_support
+2026-12-03 01:44:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:36 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:44:36 INFO Agent executed: student_support
+2026-12-03 01:44:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:36 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:44:36 INFO Agent executed: student_support
+2026-12-03 01:44:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:36 INFO Agent executed: student_support
+2026-12-03 01:44:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:36 INFO Agent executed: admin_approval
+2026-12-03 01:44:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:36 INFO Agent executed: student_support
+2026-12-03 01:44:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:36 INFO Agent executed: admin_approval
+2026-12-03 01:44:36 INFO Agent executed: admin_approval
+2026-12-03 01:44:36 INFO Admin approved a student service request
+2026-12-03 01:44:36 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:44:36 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:44:36 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:44:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:36 INFO Agent executed: admin_approval
+2026-12-03 01:44:36 INFO Admin rejected a student service request
+2026-12-03 01:44:36 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:44:36 INFO Agent executed: decline
+2026-12-03 01:44:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:36 INFO Agent executed: student_support
+2026-12-03 01:44:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:36 INFO Agent executed: admin_approval
+2026-12-03 01:44:36 INFO Agent executed: admin_approval
+2026-12-03 01:44:36 INFO Agent executed: admin_approval
+2026-12-03 01:44:36 INFO Admin rejected a student service request
+2026-12-03 01:44:36 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:44:36 INFO Agent executed: decline
+2026-12-03 01:44:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:36 INFO Agent executed: student_support
+2026-12-03 01:44:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:36 INFO Agent executed: student_support
+2026-12-03 01:44:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:36 INFO Agent executed: admin_approval
+2026-12-03 01:44:36 INFO Agent executed: admin_approval
+2026-12-03 01:44:36 INFO Admin rejected a student service request
+2026-12-03 01:44:36 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:44:36 INFO Agent executed: decline
+2026-12-03 01:44:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:36 INFO Supervisor selected student_communication: student communication draft requested
+2026-12-03 01:44:36 INFO Agent executed: student_communication
+2026-12-03 01:44:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:36 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:44:36 INFO Agent executed: student_support
+2026-12-03 01:44:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:36 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:44:36 INFO Agent executed: student_support
+2026-12-03 01:44:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:36 INFO Agent executed: admin_approval
+2026-12-03 01:44:36 INFO Agent executed: admin_approval
+2026-12-03 01:44:36 INFO Admin approved a student service request
+2026-12-03 01:44:36 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:44:36 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:44:36 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:44:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:36 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:44:36 INFO Agent executed: student_support
+2026-12-03 01:44:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:36 INFO Agent executed: admin_approval
+2026-12-03 01:44:36 INFO Agent executed: admin_approval
+2026-12-03 01:44:36 INFO Admin rejected a student service request
+2026-12-03 01:44:36 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:44:36 INFO Agent executed: decline
+2026-12-03 01:44:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:36 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:44:36 INFO Agent executed: student_support
+2026-12-03 01:44:36 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:44:36 INFO Agent executed: admin_approval
+2026-12-03 01:44:36 INFO Agent executed: admin_approval
+2026-12-03 01:44:36 INFO Admin approved a student service request
+2026-12-03 01:44:36 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:44:36 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:44:36 INFO Operations saved an approved request to data/requests.csv
+2026-12-03 01:44:36 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:44:36 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:44:36 INFO Agent executed: student_support
+2026-12-03 01:44:36 ERROR Campus Buddy could not reach the Groq service
+2026-12-03 01:45:29 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:45:29 INFO Agent executed: student_support
+2026-12-03 01:45:29 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:45:29 INFO Agent executed: admin_approval
+2026-12-03 01:45:29 INFO Telegram submitted a request for admin approval
+2026-12-03 01:45:29 INFO Agent executed: admin_approval
+2026-12-03 01:45:29 INFO Admin approved a student service request
+2026-12-03 01:45:29 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:45:29 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:45:29 INFO Operations saved an approved request using csv
+2026-12-03 01:45:29 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:45:29 INFO Telegram admin decision completed
+2026-12-03 01:45:29 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:45:29 INFO Agent executed: student_support
+2026-12-03 01:45:29 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:45:29 INFO Agent executed: admin_approval
+2026-12-03 01:45:29 INFO Telegram submitted a request for admin approval
+2026-12-03 01:45:29 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:45:29 INFO Agent executed: student_support
+2026-12-03 01:45:29 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:45:29 INFO Agent executed: admin_approval
+2026-12-03 01:45:29 INFO Telegram submitted a request for admin approval
+2026-12-03 01:45:29 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:45:29 INFO Agent executed: student_support
+2026-12-03 01:45:29 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:45:29 INFO Agent executed: admin_approval
+2026-12-03 01:45:29 INFO Telegram submitted a request for admin approval
+2026-12-03 01:45:29 INFO Agent executed: admin_approval
+2026-12-03 01:45:29 INFO Admin rejected a student service request
+2026-12-03 01:45:29 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:45:29 INFO Agent executed: decline
+2026-12-03 01:45:29 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:45:29 INFO Telegram admin decision completed
+2026-12-03 01:45:29 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:45:29 INFO Agent executed: student_support
+2026-12-03 01:45:29 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:45:29 INFO Agent executed: admin_approval
+2026-12-03 01:45:29 INFO Telegram submitted a request for admin approval
+2026-12-03 01:45:29 INFO Agent executed: admin_approval
+2026-12-03 01:45:29 INFO Admin approved a student service request
+2026-12-03 01:45:29 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:45:29 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:45:29 INFO Operations saved an approved request using csv
+2026-12-03 01:45:29 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:45:29 INFO Telegram admin decision completed
+2026-12-03 01:45:30 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:45:30 INFO Agent executed: student_support
+2026-12-03 01:45:30 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:45:30 INFO Agent executed: admin_approval
+2026-12-03 01:45:30 INFO Telegram submitted a request for admin approval
+2026-12-03 01:45:30 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:45:30 INFO Agent executed: student_support
+2026-12-03 01:45:30 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:45:30 INFO Agent executed: admin_approval
+2026-12-03 01:45:30 ERROR Telegram could not deliver an approval notification
+2026-12-03 01:45:30 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:45:30 INFO Agent executed: student_support
+2026-12-03 01:45:30 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:45:30 INFO Agent executed: admin_approval
+2026-12-03 01:45:30 INFO Telegram submitted a request for admin approval
+2026-12-03 01:45:30 WARNING Rejected an unauthorized Telegram approval action
+2026-12-03 01:45:30 WARNING Email notification skipped; GMAIL_ADDRESS or GMAIL_APP_PASSWORD is missing
+2026-12-03 01:45:30 WARNING Google Sheets unavailable (mock credentials missing); using CSV fallback
+2026-12-03 01:45:30 WARNING Google Sheets unavailable (SHEET_ID is not configured.); using CSV fallback
+2026-12-03 01:45:33 ERROR Graph stopped at its configured recursion limit
+2026-12-03 01:45:33 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:45:33 INFO Agent executed: student_support
+2026-12-03 01:45:33 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:45:33 INFO Agent executed: admin_approval
+2026-12-03 01:45:33 INFO Agent executed: admin_approval
+2026-12-03 01:45:33 INFO Admin approved a student service request
+2026-12-03 01:45:33 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:45:33 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:45:33 INFO Operations saved an approved request using csv
+2026-12-03 01:45:33 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:45:33 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:45:33 INFO Agent executed: student_support
+2026-12-03 01:45:33 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:45:33 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:45:33 INFO Agent executed: student_support
+2026-12-03 01:45:33 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:45:33 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:45:33 INFO Agent executed: student_support
+2026-12-03 01:45:33 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:45:33 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:45:33 INFO Agent executed: student_support
+2026-12-03 01:45:33 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:45:33 INFO Agent executed: admin_approval
+2026-12-03 01:45:33 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:45:33 INFO Agent executed: student_support
+2026-12-03 01:45:33 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:45:33 INFO Agent executed: admin_approval
+2026-12-03 01:45:33 INFO Agent executed: admin_approval
+2026-12-03 01:45:33 INFO Admin approved a student service request
+2026-12-03 01:45:33 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:45:33 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:45:33 INFO Operations saved an approved request using csv
+2026-12-03 01:45:33 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:45:33 INFO Agent executed: admin_approval
+2026-12-03 01:45:33 INFO Admin rejected a student service request
+2026-12-03 01:45:33 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:45:33 INFO Agent executed: decline
+2026-12-03 01:45:33 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:45:33 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:45:33 INFO Agent executed: student_support
+2026-12-03 01:45:33 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:45:33 INFO Agent executed: admin_approval
+2026-12-03 01:45:33 INFO Agent executed: admin_approval
+2026-12-03 01:45:33 INFO Agent executed: admin_approval
+2026-12-03 01:45:33 INFO Admin rejected a student service request
+2026-12-03 01:45:33 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:45:33 INFO Agent executed: decline
+2026-12-03 01:45:33 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:45:33 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:45:33 INFO Agent executed: student_support
+2026-12-03 01:45:33 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:45:33 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:45:33 INFO Agent executed: student_support
+2026-12-03 01:45:33 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:45:33 INFO Agent executed: admin_approval
+2026-12-03 01:45:33 INFO Agent executed: admin_approval
+2026-12-03 01:45:33 INFO Admin rejected a student service request
+2026-12-03 01:45:33 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:45:33 INFO Agent executed: decline
+2026-12-03 01:45:33 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:45:33 INFO Supervisor selected student_communication: student communication draft requested
+2026-12-03 01:45:33 INFO Agent executed: student_communication
+2026-12-03 01:45:33 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:45:33 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:45:33 INFO Agent executed: student_support
+2026-12-03 01:45:33 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:45:33 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:45:33 INFO Agent executed: student_support
+2026-12-03 01:45:33 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:45:33 INFO Agent executed: admin_approval
+2026-12-03 01:45:33 INFO Agent executed: admin_approval
+2026-12-03 01:45:33 INFO Admin approved a student service request
+2026-12-03 01:45:33 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:45:33 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:45:33 INFO Operations saved an approved request using csv
+2026-12-03 01:45:33 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:45:33 INFO Supervisor selected student_support: structured LLM judgement for an uncertain message; student details need support
+2026-12-03 01:45:33 INFO Agent executed: student_support
+2026-12-03 01:45:33 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:45:33 INFO Agent executed: admin_approval
+2026-12-03 01:45:33 INFO Agent executed: admin_approval
+2026-12-03 01:45:33 INFO Admin rejected a student service request
+2026-12-03 01:45:33 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:45:33 INFO Agent executed: decline
+2026-12-03 01:45:33 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:45:33 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:45:33 INFO Agent executed: student_support
+2026-12-03 01:45:33 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:45:33 INFO Agent executed: admin_approval
+2026-12-03 01:45:34 INFO Agent executed: admin_approval
+2026-12-03 01:45:34 INFO Admin approved a student service request
+2026-12-03 01:45:34 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:45:34 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:45:34 INFO Operations saved an approved request using csv
+2026-12-03 01:45:34 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:45:34 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 01:45:34 INFO Agent executed: student_support
+2026-12-03 01:45:34 ERROR Campus Buddy could not reach the Groq service
+2026-12-03 01:57:42 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:57:42 INFO Agent executed: student_support
+2026-12-03 01:57:42 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:57:43 INFO Agent executed: admin_approval
+2026-12-03 01:57:43 INFO Telegram submitted a request for admin approval
+2026-12-03 01:57:43 INFO Agent executed: admin_approval
+2026-12-03 01:57:43 INFO Admin approved a student service request
+2026-12-03 01:57:43 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:57:43 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:57:43 INFO Operations saved an approved request using csv
+2026-12-03 01:57:43 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:57:43 INFO Telegram admin decision completed
+2026-12-03 01:57:43 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:57:43 INFO Agent executed: student_support
+2026-12-03 01:57:43 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:57:43 INFO Agent executed: admin_approval
+2026-12-03 01:57:43 INFO Telegram submitted a request for admin approval
+2026-12-03 01:57:43 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:57:43 INFO Agent executed: student_support
+2026-12-03 01:57:43 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:57:43 INFO Agent executed: admin_approval
+2026-12-03 01:57:43 INFO Telegram submitted a request for admin approval
+2026-12-03 01:57:43 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:57:43 INFO Agent executed: student_support
+2026-12-03 01:57:43 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:57:43 INFO Agent executed: admin_approval
+2026-12-03 01:57:43 INFO Telegram submitted a request for admin approval
+2026-12-03 01:57:43 INFO Agent executed: admin_approval
+2026-12-03 01:57:43 INFO Admin rejected a student service request
+2026-12-03 01:57:43 INFO Supervisor selected decline: admin rejected the request
+2026-12-03 01:57:43 INFO Agent executed: decline
+2026-12-03 01:57:43 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:57:43 INFO Telegram admin decision completed
+2026-12-03 01:57:43 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:57:43 INFO Agent executed: student_support
+2026-12-03 01:57:43 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:57:43 INFO Agent executed: admin_approval
+2026-12-03 01:57:43 INFO Telegram submitted a request for admin approval
+2026-12-03 01:57:43 INFO Agent executed: admin_approval
+2026-12-03 01:57:43 INFO Admin approved a student service request
+2026-12-03 01:57:43 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 01:57:43 WARNING Google Sheets unavailable (mock failure); using CSV fallback
+2026-12-03 01:57:43 INFO Operations saved an approved request using csv
+2026-12-03 01:57:43 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 01:57:43 INFO Telegram admin decision completed
+2026-12-03 01:57:43 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:57:43 INFO Agent executed: student_support
+2026-12-03 01:57:43 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:57:43 INFO Agent executed: admin_approval
+2026-12-03 01:57:43 INFO Telegram submitted a request for admin approval
+2026-12-03 01:57:43 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:57:43 INFO Agent executed: student_support
+2026-12-03 01:57:43 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:57:43 INFO Agent executed: admin_approval
+2026-12-03 01:57:43 ERROR Telegram could not deliver an approval notification
+2026-12-03 01:57:43 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 01:57:43 INFO Agent executed: student_support
+2026-12-03 01:57:43 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 01:57:43 INFO Agent executed: admin_approval
+2026-12-03 01:57:43 INFO Telegram submitted a request for admin approval
+2026-12-03 01:57:43 WARNING Rejected an unauthorized Telegram approval action
+2026-12-03 01:57:44 WARNING Email notification skipped; GMAIL_ADDRESS or GMAIL_APP_PASSWORD is missing
+2026-12-03 01:57:44 WARNING Google Sheets unavailable (mock credentials missing); using CSV fallback
+2026-12-03 01:57:44 WARNING Google Sheets unavailable (SHEET_ID is not configured.); using CSV fallback
+2026-12-03 09:35:07 INFO Startup checkpoint: main() entered (pid=23064, python=C:\Users\Deel\AppData\Local\Microsoft\WindowsApps\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\python.exe, cwd=C:\Users\Deel\OneDrive\Documents\Day-8)
+2026-12-03 09:35:07 INFO Startup checkpoint: before build_application()
+2026-12-03 09:35:09 INFO Startup checkpoint: build_application() completed
+2026-12-03 09:35:09 INFO Startup checkpoint: before Application.run_polling()
+2026-12-03 09:38:42 INFO Supervisor selected student_support: message requests a student service; student details need support
+2026-12-03 09:38:42 INFO Agent executed: student_support
+2026-12-03 09:38:44 INFO Supervisor selected admin_approval: complete request requires admin approval
+2026-12-03 09:38:44 INFO Agent executed: admin_approval
+2026-12-03 09:38:51 INFO Telegram submitted a request for admin approval
+2026-12-03 09:38:58 INFO Agent executed: admin_approval
+2026-12-03 09:38:58 INFO Admin approved a student service request
+2026-12-03 09:38:58 INFO Supervisor selected operations: admin approval recorded; operations may process the request
+2026-12-03 09:39:10 INFO Operations saved an approved request using sheets
+2026-12-03 09:39:10 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 09:39:13 WARNING Telegram could not acknowledge an approval action
+2026-12-03 09:39:15 INFO Telegram admin decision completed
+2026-12-03 09:47:33 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 09:47:33 INFO Agent executed: student_support
+2026-12-03 09:47:34 INFO Supervisor selected FINISH: using the existing intent
+2026-12-03 09:48:51 INFO Supervisor selected student_support: student support handles information and greetings
+2026-12-03 09:48:51 INFO Agent executed: student_support
+2026-12-03 09:48:51 INFO Supervisor selected FINISH: using the existing intent
